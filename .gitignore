@@ -1,10 +1,12 @@
+# Carpetas autogeneradas y binarios de Unreal Engine
 Binaries/
-DerivedDataCache/
 Intermediate/
 Saved/
-.vscode/
+DerivedDataCache/
 .vs/
-*.VC.db
-*.opendb
-*.sdf
 *.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
